@@ -9,6 +9,8 @@ have access to, much faster than the normal single-stream download.
 ## Supported content
 - **Videos only.** The extension works only with Google Drive video files that can be
   played in Drive's built-in video player.
+- **View-only videos are supported.** It should work on any video you can play in the
+  Drive viewer, including view-only videos where the Download option is disabled.
 - Documents, PDFs, images, folders and other file types are not supported.
 - If a video isn't played in the Drive viewer, there's nothing for the extension to detect.
 
@@ -34,6 +36,9 @@ have access to, much faster than the normal single-stream download.
 
 ## Notes
 - Stream links expire after about 3 hours. Reload the video page to get a fresh one.
+- Download restrictions on a Drive file are set by its owner. Only use this on videos
+  you have permission to keep offline, such as lecture recordings your institution
+  provides for you to watch.
 - Not affiliated with, endorsed by, or sponsored by Google.
 
 ## Disclaimer
