@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Downloading…</title>
+<style>
+ body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#202124}
+ .bar{height:14px;background:#e8eaed;border-radius:7px;overflow:hidden;margin:14px 0}
+ #fill{height:100%;width:0;background:#1a73e8;transition:width .3s}
+ #msg{color:#5f6368;font-size:14px;white-space:pre-line}
+ .err{color:#d93025!important}
+ button{padding:6px 14px}
+</style></head>
+<body>
+ <h3 id="title">Preparing…</h3>
+ <div class="bar"><div id="fill"></div></div>
+ <div id="msg"></div>
+ <p><button id="cancel">Cancel</button></p>
+ <script src="downloader.js"></script>
+</body></html>

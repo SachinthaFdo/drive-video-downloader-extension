@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Drive Video Fast Downloader (Personal)",
+  "version": "1.0.0",
+  "description": "Detects Google Drive video playback, grabs the itag 37 (1080p) stream and downloads it with parallel range requests.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage", "downloads", "tabs", "declarativeNetRequest"],
+  "host_permissions": [
+    "https://*.google.com/*",
+    "https://*.googleusercontent.com/*",
+    "https://*.googlevideo.com/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Drive Video Fast Downloader" },
+  "content_scripts": [
+    {
+      "matches": ["https://drive.google.com/*", "https://docs.google.com/*"],
+      "js": ["hook.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://drive.google.com/*", "https://docs.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
