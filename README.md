@@ -1,7 +1,16 @@
 # Drive Video Fast Downloader
 
-A personal-use Chrome extension (Manifest V3) for downloading Google Drive videos
-you already have access to, much faster than the normal single-stream download.
+A Chrome extension (Manifest V3) for downloading Google Drive videos you already
+have access to, much faster than the normal single-stream download.
+
+> **Personal and educational use only.** Do not use this tool for redistribution,
+> commercial use, or on content you are not authorized to access.
+
+## Supported content
+- **Videos only.** The extension works only with Google Drive video files that can be
+  played in Drive's built-in video player.
+- Documents, PDFs, images, folders and other file types are not supported.
+- If a video isn't played in the Drive viewer, there's nothing for the extension to detect.
 
 ## How it works
 - Hooks `fetch`/XHR on Drive pages to read the `/drive/media/<id>/playback` response
@@ -25,6 +34,10 @@ you already have access to, much faster than the normal single-stream download.
 
 ## Notes
 - Stream links expire after about 3 hours. Reload the video page to get a fresh one.
-- Intended for personal use on content you are authorized to access. Not for production
-  or redistribution.
-- Not affiliated with Google.
+- Not affiliated with, endorsed by, or sponsored by Google.
+
+## Disclaimer
+This project is provided for **personal and educational purposes only**. You are
+responsible for complying with Google's Terms of Service, your institution's policies,
+and the copyright and licensing terms of any content you download. The author accepts
+no liability for misuse.
